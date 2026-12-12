@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anjwan-landscaping.vercel.app/sitemap.xml
